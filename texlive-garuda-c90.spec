@@ -12,8 +12,6 @@ Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/garuda-c90.r%{tl
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/garuda-c90.source.r%{tl_revision}.tar.xz
 BuildArch:	noarch
 BuildSystem:	texlive
-BuildRequires:	texlive-tlpkg
-%texlive_base_requires
 Requires:	texlive(fonts-tlwg)
 Provides:	texlive(%{tl_name}) = %{tl_revision}
 
