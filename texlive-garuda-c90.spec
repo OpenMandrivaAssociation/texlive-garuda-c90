@@ -13,8 +13,16 @@ Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/garuda-c90.sourc
 BuildArch:	noarch
 BuildSystem:	texlive
 Requires:	texlive(fonts-tlwg)
-Provides:	texlive(%{tl_name}) = %{tl_revision}
+Requires:	texlive-tlpkg
+Provides:	texlive(%{tl_name}) = %{version}
 
 %description
 TeX support (from CJK) for the garuda font
 
+
+%install -a
+mkdir -p %{buildroot}%{_texmf_updmap_d}
+cat > %{buildroot}%{_texmf_updmap_d}/%{tl_name} <<'TL_DROPIN_EOF'
+# from garuda-c90:
+Map garuda-c90.map
+TL_DROPIN_EOF
