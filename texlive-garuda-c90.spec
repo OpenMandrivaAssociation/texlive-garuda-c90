@@ -3,10 +3,10 @@
 
 Name:		texlive-%{tl_name}
 Version:	%{tl_revision}
-Release:	1
+Release:	2
 Summary:	TeX support (from CJK) for the garuda font
 Group:		Publishing
-URL:		https://www.ctan.org/pkg/garuda-c90
+URL:		https://tug.org/texlive/
 License:	LPPL
 Source0:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/garuda-c90.r%{tl_revision}.tar.xz
 Source1:	https://mirrors.ctan.org/systems/texlive/tlnet/archive/garuda-c90.source.r%{tl_revision}.tar.xz
